@@ -12,7 +12,9 @@ build/
 
 # Local IDE and machine settings
 .idea/
-.vscode/
+.vscode/*
+!.vscode/launch.json
+!.vscode/extensions.json
 **/local.properties
 
 # Android build output

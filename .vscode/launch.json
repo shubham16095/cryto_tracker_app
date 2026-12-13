@@ -1,0 +1,22 @@
+﻿{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Crypto Tracker App",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "Crypto Tracker App (Profile Mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "Crypto Tracker App (Release Mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
