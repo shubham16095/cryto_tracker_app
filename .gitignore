@@ -1,0 +1,38 @@
+# Bundled Flutter SDK
+/flutter/
+
+# Dart and Flutter generated files
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Local IDE and machine settings
+.idea/
+.vscode/
+**/local.properties
+
+# Android build output
+/android/.gradle/
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+
+# iOS generated files
+/ios/Flutter/ephemeral/
+/ios/Flutter/.last_build_id
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/Runner/GeneratedPluginRegistrant.*
+
+# Signing credentials
+*.jks
+*.keystore
+key.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
